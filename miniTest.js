@@ -17,7 +17,7 @@ if (n < 0) {
 
 if (n > 0) {
     for (let i = 1; i <= n; i++) {
-        console.log(i );
+        console.log(i);
     }
 } else {
     console.log(`Gia tri ${n} khong hop le de tao day so`);
@@ -38,4 +38,5 @@ for (let i = 1; i <= 50; i++) {
     }
 }
 console.log(`Tong Fizz = ${total}`);
+
 
