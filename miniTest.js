@@ -1,3 +1,4 @@
+//Bai 1
 let n = 20;
 
 if (n % 2 === 0) {
@@ -22,6 +23,7 @@ if (n > 0) {
     console.log(`Gia tri ${n} khong hop le de tao day so`);
 }
 
+//Bai 2
 let total = 0;
 for (let i = 1; i <= 50; i++) {
     if (i % 3 === 0 && i % 5 ===0) {
@@ -36,3 +38,4 @@ for (let i = 1; i <= 50; i++) {
     }
 }
 console.log(`Tong Fizz = ${total}`);
+
